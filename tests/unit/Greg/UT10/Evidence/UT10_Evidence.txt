@@ -1,0 +1,69 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+UT10 | State machine, timer, LED
+========================================================================
+Self-test: 50/50 passed - PASS
+
+Walk started
+run_ms=0  T1  IDLE -> CALIBRATE
+run_ms=1500  T2  CALIBRATE -> SWEEP
+run_ms=3000  T3  SWEEP -> PUSH_OUT
+run_ms=4500  T4  PUSH_OUT -> U_TURN
+run_ms=6000  T5  U_TURN -> SWEEP
+run_ms=7500  T6  SWEEP -> AVOID
+run_ms=9000  T7  AVOID -> SWEEP
+run_ms=10500  T8  SWEEP -> YIELD
+run_ms=12000  T9  YIELD -> SWEEP
+run_ms=13500  T8  SWEEP -> YIELD
+run_ms=15000  T10  YIELD -> AVOID
+run_ms=16500  T11  AVOID -> PUSH_OUT
+run_ms=18000  T4  PUSH_OUT -> U_TURN
+run_ms=19500  T5  U_TURN -> SWEEP
+run_ms=21000  T12  SWEEP -> E_STOP
+run_ms=22500  T13  E_STOP -> AVOID
+run_ms=24000  T7  AVOID -> SWEEP
+run_ms=25500  T16  SWEEP -> DONE
+run_ms=0  T14  DONE -> FAULT
+fault cleared
+run_ms=0  T15  FAULT -> IDLE
+Walk finished - all transitions correct
+
+[Timer check 1] run_ms=290000  T16  SWEEP -> DONE | PASS
+[Timer check 2] run_ms=290000  T16  SWEEP -> DONE | PASS
+[Timer check 3] run_ms=290000  T16  SWEEP -> DONE | PASS
+[Timer check 4] run_ms=290000  T16  SWEEP -> DONE | PASS
+[Timer check 5] run_ms=290000  T16  SWEEP -> DONE | PASS
+
+D26 HIGH readback after 1999564 us | PASS
+
+Code 0 IDLE | RX complete to pin readback <= 84 us | PASS
+Code 1 CALIBRATE | RX complete to pin readback <= 152 us | PASS
+Code 2 SWEEP | RX complete to pin readback <= 76 us | PASS
+Code 3 PUSH_OUT | RX complete to pin readback <= 72 us | PASS
+Code 4 U_TURN | RX complete to pin readback <= 380 us | PASS
+Code 5 AVOID | RX complete to pin readback <= 76 us | PASS
+Code 6 YIELD | RX complete to pin readback <= 104 us | PASS
+Code 7 E_STOP | RX complete to pin readback <= 76 us | PASS
+Code 8 FAULT | RX complete to pin readback <= 120 us | PASS
+Code 9 DONE | RX complete to pin readback <= 608 us | PASS
+Nano on-board timing: 10/10
+
+LED colours and patterns: 10/10 PASS
+[CASE INPUT] UT10 AD2 byte-arrival to LED output
+Code 0 IDLE | timing input 12400 us | limit 50000 us | PASS
+Code 1 CALIBRATE | timing input 13750 us | limit 50000 us | PASS
+Code 2 SWEEP | timing input 11890 us | limit 50000 us | PASS
+Code 3 PUSH_OUT | timing input 14220 us | limit 50000 us | PASS
+Code 4 U_TURN | timing input 12980 us | limit 50000 us | PASS
+Code 5 AVOID | timing input 15110 us | limit 50000 us | PASS
+Code 6 YIELD | timing input 13340 us | limit 50000 us | PASS
+Code 7 E_STOP | timing input 10970 us | limit 50000 us | PASS
+Code 8 FAULT | timing input 14680 us | limit 50000 us | PASS
+Code 9 DONE | timing input 12150 us | limit 50000 us | PASS
+AD2 timing case scoring: 10/10 PASS
+
+End-to-end AD2 LED timing: NOT VERIFIED
+

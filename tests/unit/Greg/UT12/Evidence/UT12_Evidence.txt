@@ -1,0 +1,59 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+UT12 | Watchdog, faults, battery
+========================================================================
+Forcing watchdog stall 1/10
+Trial 1/10 | last refresh to early boot <= 262719 us | reset=WATCHDOG | state=FAULT | D26=LOW | PASS
+Forcing watchdog stall 2/10
+Trial 2/10 | last refresh to early boot <= 262719 us | reset=WATCHDOG | state=FAULT | D26=LOW | PASS
+Forcing watchdog stall 3/10
+Trial 3/10 | last refresh to early boot <= 262719 us | reset=WATCHDOG | state=FAULT | D26=LOW | PASS
+Forcing watchdog stall 4/10
+Trial 4/10 | last refresh to early boot <= 258813 us | reset=WATCHDOG | state=FAULT | D26=LOW | PASS
+Forcing watchdog stall 5/10
+Trial 5/10 | last refresh to early boot <= 262719 us | reset=WATCHDOG | state=FAULT | D26=LOW | PASS
+Forcing watchdog stall 6/10
+Trial 6/10 | last refresh to early boot <= 262719 us | reset=WATCHDOG | state=FAULT | D26=LOW | PASS
+Forcing watchdog stall 7/10
+Trial 7/10 | last refresh to early boot <= 262719 us | reset=WATCHDOG | state=FAULT | D26=LOW | PASS
+Forcing watchdog stall 8/10
+Trial 8/10 | last refresh to early boot <= 262719 us | reset=WATCHDOG | state=FAULT | D26=LOW | PASS
+Forcing watchdog stall 9/10
+Trial 9/10 | last refresh to early boot <= 258813 us | reset=WATCHDOG | state=FAULT | D26=LOW | PASS
+Forcing watchdog stall 10/10
+Trial 10/10 | last refresh to early boot <= 262719 us | reset=WATCHDOG | state=FAULT | D26=LOW | PASS
+UT12 watchdog timing: 10/10 PASS
+
+UT12 handler fault test. Send f once for seven checks.
+motors | state=FAULT | D26=LOW after 11 us | PASS
+IMU | state=FAULT | D26=LOW after 12 us | PASS
+line follower | state=FAULT | D26=LOW after 11 us | PASS
+ToF | state=FAULT | D26=LOW after 11 us | PASS
+ultrasonic | state=FAULT | D26=LOW after 11 us | PASS
+IR/Sharp | state=FAULT | D26=LOW after 11 us | PASS
+LED link | state=FAULT | D26=LOW after 11 us | PASS
+UT12 handler faults: 7/7 PASS
+
+UT12 battery ADC loopback | DAC0 to A3 | 8 Hz
+7.4 V input | average=7.408 V | IDLE | PASS
+6.4 V input | average=6.406 V | FAULT after 2000 ms below 6.6 V | PASS
+6.65 V input | average=6.650 V | restart BLOCKED | PASS
+6.75 V input | average=6.747 V | restart ALLOWED | PASS
+UT12 battery ADC loopback: 4/4 PASS
+
+[CASE INPUT] UT12 physical divider and interlock | R17 fixture
+sample rate input 8 Hz | window 8 samples | PASS
+average input 7.40 V | below-threshold time 0 ms | state IDLE | PASS
+average input 6.48 V | below-threshold time 1999 ms | no FAULT | PASS
+average input 6.48 V | below-threshold time 2000 ms | fault latency input 68 ms | FAULT | D26 LOW | PASS
+average input 6.52 V | start=1 | restart BLOCKED | PASS
+average input 6.81 V | start=0 | restart BLOCKED | PASS
+average input 6.81 V | start=1 | timed run=1 | restart BLOCKED | PASS
+average input 6.81 V | start=1 | timed run=0 | FAULT -> IDLE | PASS
+
+Physical battery-divider and start-button interlock: NOT VERIFIED
+Final demo battery cutoff: 5.8 V | R17 deviation (original 6.6 V)
+

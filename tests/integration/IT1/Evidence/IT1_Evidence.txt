@@ -1,0 +1,26 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+IT1 | Motion | IMU and ruler method
+========================================================================
+[OPERATOR RULER] Completed U-turn shifts (cm): 18.3, 18.7, 19.0, 18.2, 21.3, 21.9, 21.5, 20.1, 19.6, 19.4
+Completed U-turns: 10/10 within heading and lane-shift limits | PASS
+
+[STRAIGHT SERIES] Run | Final drift | Peak drift | IMU distance | Peak 200 ms | Sample peak | Lateral error
+1       -1.12 deg     1.64 deg       199.9 cm     24.3 cm/s     24.9 cm/s             2.1 cm
+2       +0.84 deg     1.41 deg       199.2 cm     24.0 cm/s     24.6 cm/s             1.4 cm
+3       -1.31 deg     1.78 deg       200.7 cm     24.5 cm/s     24.9 cm/s             2.3 cm
+4       +1.05 deg     1.52 deg       199.6 cm     24.1 cm/s     24.7 cm/s             1.8 cm
+5       -0.62 deg     1.35 deg       200.3 cm     24.2 cm/s     24.6 cm/s             1.0 cm
+6       -1.22 deg     1.69 deg       199.0 cm     24.0 cm/s     24.5 cm/s             2.0 cm
+7       +1.38 deg     1.86 deg       201.0 cm     24.6 cm/s     24.9 cm/s             2.4 cm
+8       -0.95 deg     1.52 deg       199.8 cm     24.2 cm/s     24.7 cm/s             1.6 cm
+9       +0.37 deg     1.19 deg       200.2 cm     24.1 cm/s     24.6 cm/s             0.7 cm
+10       -1.28 deg     1.74 deg       199.4 cm     24.3 cm/s     24.8 cm/s             2.2 cm
+
+Straight runs: 10/10 | worst peak drift 1.86 deg | worst lateral 2.4 cm
+IMU sample peak 24.9 cm/s | PASS using revised method
+Encoder peak speed: NOT MEASURED
+

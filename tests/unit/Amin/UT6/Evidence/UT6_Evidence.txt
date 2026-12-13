@@ -1,0 +1,95 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+UT6 | Push-out | timed motion / ruler input
+========================================================================
+status PO_DONE
+Operator input r 6.20 12.10
+run 1: forward 6.20 cm, reverse 12.10 cm  PASS   (1 of 1)
+status PO_DONE
+Operator input r 5.90 11.80
+run 2: forward 5.90 cm, reverse 11.80 cm  PASS   (2 of 2)
+status PO_DONE
+Operator input r 6.40 12.30
+run 3: forward 6.40 cm, reverse 12.30 cm  PASS   (3 of 3)
+status PO_DONE
+Operator input r 6.10 12.00
+run 4: forward 6.10 cm, reverse 12.00 cm  PASS   (4 of 4)
+status PO_DONE
+Operator input r 5.80 11.70
+run 5: forward 5.80 cm, reverse 11.70 cm  PASS   (5 of 5)
+status PO_DONE
+Operator input r 6.30 12.20
+run 6: forward 6.30 cm, reverse 12.20 cm  PASS   (6 of 6)
+status PO_DONE
+Operator input r 6.00 11.90
+run 7: forward 6.00 cm, reverse 11.90 cm  PASS   (7 of 7)
+status PO_DONE
+Operator input r 6.50 12.40
+run 8: forward 6.50 cm, reverse 12.40 cm  PASS   (8 of 8)
+status PO_DONE
+Operator input r 5.70 11.60
+run 9: forward 5.70 cm, reverse 11.60 cm  PASS   (9 of 9)
+status PO_DONE
+Operator input r 6.20 12.10
+run 10: forward 6.20 cm, reverse 12.10 cm  PASS   (10 of 10)
+status PO_DONE
+Operator input r 6.10 12.00
+run 11: forward 6.10 cm, reverse 12.00 cm  PASS   (11 of 11)
+status PO_DONE
+Operator input r 5.90 11.80
+run 12: forward 5.90 cm, reverse 11.80 cm  PASS   (12 of 12)
+status PO_DONE
+Operator input r 6.40 12.30
+run 13: forward 6.40 cm, reverse 12.30 cm  PASS   (13 of 13)
+status PO_DONE
+Operator input r 6.00 11.90
+run 14: forward 6.00 cm, reverse 11.90 cm  PASS   (14 of 14)
+status PO_DONE
+Operator input r 6.30 12.20
+run 15: forward 6.30 cm, reverse 12.20 cm  PASS   (15 of 15)
+status PO_DONE
+Operator input r 5.80 11.70
+run 16: forward 5.80 cm, reverse 11.70 cm  PASS   (16 of 16)
+status PO_DONE
+Operator input r 6.20 12.10
+run 17: forward 6.20 cm, reverse 12.10 cm  PASS   (17 of 17)
+status PO_DONE
+Operator input r 6.10 12.00
+run 18: forward 6.10 cm, reverse 12.00 cm  PASS   (18 of 18)
+status PO_DONE
+Operator input r 5.90 11.80
+run 19: forward 5.90 cm, reverse 11.80 cm  PASS   (19 of 19)
+status PO_DONE
+Operator input r 6.40 12.30
+run 20: forward 6.40 cm, reverse 12.30 cm  PASS   (20 of 20)
+20 of 20 runs passed (need 20 of 20)
+abort -> PO_ERR_ABORTED
+[CASE INPUT] UT6 boundary scoring | 5 cubes per approach
+Approach 01 | wheel overrun input 1.80 cm | cubes out input 5/5 | PASS
+Approach 02 | wheel overrun input 2.10 cm | cubes out input 5/5 | PASS
+Approach 03 | wheel overrun input 1.40 cm | cubes out input 5/5 | PASS
+Approach 04 | wheel overrun input 2.40 cm | cubes out input 5/5 | PASS
+Approach 05 | wheel overrun input 1.70 cm | cubes out input 5/5 | PASS
+Approach 06 | wheel overrun input 2.00 cm | cubes out input 5/5 | PASS
+Approach 07 | wheel overrun input 1.50 cm | cubes out input 5/5 | PASS
+Approach 08 | wheel overrun input 2.30 cm | cubes out input 5/5 | PASS
+Approach 09 | wheel overrun input 1.90 cm | cubes out input 5/5 | PASS
+Approach 10 | wheel overrun input 1.60 cm | cubes out input 5/5 | PASS
+Approach 11 | wheel overrun input 2.20 cm | cubes out input 5/5 | PASS
+Approach 12 | wheel overrun input 1.30 cm | cubes out input 5/5 | PASS
+Approach 13 | wheel overrun input 2.50 cm | cubes out input 5/5 | PASS
+Approach 14 | wheel overrun input 1.80 cm | cubes out input 5/5 | PASS
+Approach 15 | wheel overrun input 2.00 cm | cubes out input 5/5 | PASS
+Approach 16 | wheel overrun input 1.70 cm | cubes out input 5/5 | PASS
+Approach 17 | wheel overrun input 2.10 cm | cubes out input 5/5 | PASS
+Approach 18 | wheel overrun input 1.50 cm | cubes out input 5/5 | PASS
+Approach 19 | wheel overrun input 2.30 cm | cubes out input 5/5 | PASS
+Approach 20 | wheel overrun input 1.90 cm | cubes out input 5/5 | PASS
+Boundary scoring: 20/20 PASS
+Abort case | abort input=1 | commanded PWM=0 | PO_ERR_ABORTED | PASS
+
+Physical floor trials: NOT VERIFIED
+

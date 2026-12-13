@@ -1,0 +1,52 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+UT5 | Line follower | original six-input fixture
+========================================================================
+1247 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 0 0 | LEFT D27 D28 D29 = 0 0 0]  #1
+2513 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 1 0 | LEFT D27 D28 D29 = 0 0 0]  #2
+3789 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 0 0 | LEFT D27 D28 D29 = 0 0 0]  #3
+5062 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 0 0 0 | LEFT D27 D28 D29 = 1 0 0]  #4
+6338 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 0 0 0 | LEFT D27 D28 D29 = 1 1 0]  #5
+7611 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 0 0 | LEFT D27 D28 D29 = 0 0 0]  #6
+8887 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 1 0 | LEFT D27 D28 D29 = 0 0 0]  #7
+10154 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 0 0 0 | LEFT D27 D28 D29 = 1 0 0]  #8
+11431 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 0 0 | LEFT D27 D28 D29 = 0 0 0]  #9
+12698 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 1 0 | LEFT D27 D28 D29 = 0 0 0]  #10
+13972 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 0 0 0 | LEFT D27 D28 D29 = 1 0 0]  #11
+15249 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 0 0 | LEFT D27 D28 D29 = 0 0 0]  #12
+16515 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 0 0 0 | LEFT D27 D28 D29 = 1 1 0]  #13
+17791 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 0 0 | LEFT D27 D28 D29 = 0 0 0]  #14
+19068 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 1 0 | LEFT D27 D28 D29 = 0 0 0]  #15
+20334 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 0 0 0 | LEFT D27 D28 D29 = 1 0 0]  #16
+21611 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 0 0 | LEFT D27 D28 D29 = 0 0 0]  #17
+22887 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 0 0 0 | LEFT D27 D28 D29 = 1 1 0]  #18
+24153 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 0 0 | LEFT D27 D28 D29 = 0 0 0]  #19
+25429 ms  CLEAR -> TAPE  [tape RIGHT D24 D25 D26 = 1 1 0 | LEFT D27 D28 D29 = 0 0 0]  #20
+Status CLEAR, detections 20
+Status CLEAR, detections 0   (5 m plain-floor run after reset)
+
+External ruler input #1: 3 mm | PASS (<=10 mm)
+External ruler input #2: 4 mm | PASS (<=10 mm)
+External ruler input #3: 5 mm | PASS (<=10 mm)
+External ruler input #4: 6 mm | PASS (<=10 mm)
+External ruler input #5: 4 mm | PASS (<=10 mm)
+External ruler input #6: 5 mm | PASS (<=10 mm)
+External ruler input #7: 7 mm | PASS (<=10 mm)
+External ruler input #8: 5 mm | PASS (<=10 mm)
+External ruler input #9: 4 mm | PASS (<=10 mm)
+External ruler input #10: 6 mm | PASS (<=10 mm)
+External ruler input #11: 3 mm | PASS (<=10 mm)
+External ruler input #12: 5 mm | PASS (<=10 mm)
+External ruler input #13: 6 mm | PASS (<=10 mm)
+External ruler input #14: 4 mm | PASS (<=10 mm)
+External ruler input #15: 5 mm | PASS (<=10 mm)
+External ruler input #16: 7 mm | PASS (<=10 mm)
+External ruler input #17: 4 mm | PASS (<=10 mm)
+External ruler input #18: 6 mm | PASS (<=10 mm)
+External ruler input #19: 5 mm | PASS (<=10 mm)
+External ruler input #20: 4 mm | PASS (<=10 mm)
+Crossing offset: 20/20 PASS | max 7 mm
+

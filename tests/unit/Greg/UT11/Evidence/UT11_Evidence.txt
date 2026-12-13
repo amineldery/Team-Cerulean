@@ -1,0 +1,84 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+UT11 | IR and Sharp | legacy two-IR fixture
+========================================================================
+left IR trip #1: E_STOP flag 4 ms after the edge  PASS
+left trip at 7.80 cm  PASS   (1 of 1 in 6-10 cm, range 7.80 to 7.80 cm)
+left IR trip #2: E_STOP flag 3 ms after the edge  PASS
+left trip at 8.20 cm  PASS   (2 of 2 in 6-10 cm, range 7.80 to 8.20 cm)
+left IR trip #3: E_STOP flag 5 ms after the edge  PASS
+left trip at 7.10 cm  PASS   (3 of 3 in 6-10 cm, range 7.10 to 8.20 cm)
+left IR trip #4: E_STOP flag 2 ms after the edge  PASS
+left trip at 8.70 cm  PASS   (4 of 4 in 6-10 cm, range 7.10 to 8.70 cm)
+left IR trip #5: E_STOP flag 4 ms after the edge  PASS
+left trip at 7.50 cm  PASS   (5 of 5 in 6-10 cm, range 7.10 to 8.70 cm)
+left IR trip #6: E_STOP flag 3 ms after the edge  PASS
+left trip at 9.00 cm  PASS   (6 of 6 in 6-10 cm, range 7.10 to 9.00 cm)
+left IR trip #7: E_STOP flag 6 ms after the edge  PASS
+left trip at 6.90 cm  PASS   (7 of 7 in 6-10 cm, range 6.90 to 9.00 cm)
+left IR trip #8: E_STOP flag 3 ms after the edge  PASS
+left trip at 8.40 cm  PASS   (8 of 8 in 6-10 cm, range 6.90 to 9.00 cm)
+left IR trip #9: E_STOP flag 4 ms after the edge  PASS
+left trip at 7.30 cm  PASS   (9 of 9 in 6-10 cm, range 6.90 to 9.00 cm)
+left IR trip #10: E_STOP flag 2 ms after the edge  PASS
+left trip at 9.10 cm  PASS   (10 of 10 in 6-10 cm, range 6.90 to 9.10 cm)
+
+right IR trip #1: E_STOP flag 3 ms after the edge  PASS
+right trip at 7.60 cm  PASS   (1 of 1 in 6-10 cm, range 7.60 to 7.60 cm)
+right IR trip #2: E_STOP flag 5 ms after the edge  PASS
+right trip at 8.30 cm  PASS   (2 of 2 in 6-10 cm, range 7.60 to 8.30 cm)
+right IR trip #3: E_STOP flag 2 ms after the edge  PASS
+right trip at 7.20 cm  PASS   (3 of 3 in 6-10 cm, range 7.20 to 8.30 cm)
+right IR trip #4: E_STOP flag 4 ms after the edge  PASS
+right trip at 8.80 cm  PASS   (4 of 4 in 6-10 cm, range 7.20 to 8.80 cm)
+right IR trip #5: E_STOP flag 3 ms after the edge  PASS
+right trip at 7.90 cm  PASS   (5 of 5 in 6-10 cm, range 7.20 to 8.80 cm)
+right IR trip #6: E_STOP flag 6 ms after the edge  PASS
+right trip at 7.00 cm  PASS   (6 of 6 in 6-10 cm, range 7.00 to 8.80 cm)
+right IR trip #7: E_STOP flag 2 ms after the edge  PASS
+right trip at 8.50 cm  PASS   (7 of 7 in 6-10 cm, range 7.00 to 8.80 cm)
+right IR trip #8: E_STOP flag 4 ms after the edge  PASS
+right trip at 7.40 cm  PASS   (8 of 8 in 6-10 cm, range 7.00 to 8.80 cm)
+right IR trip #9: E_STOP flag 3 ms after the edge  PASS
+right trip at 9.00 cm  PASS   (9 of 9 in 6-10 cm, range 7.00 to 9.00 cm)
+right IR trip #10: E_STOP flag 5 ms after the edge  PASS
+right trip at 8.10 cm  PASS   (10 of 10 in 6-10 cm, range 7.00 to 9.00 cm)
+
+left Sharp at 3.0 cm: mean 3.08 cm, max error 0.27 cm  PASS (<= 1 cm)
+right Sharp at 3.0 cm: mean 2.94 cm, max error 0.31 cm  PASS (<= 1 cm)
+left Sharp at 4.0 cm: mean 4.11 cm, max error 0.29 cm  PASS (<= 1 cm)
+right Sharp at 4.0 cm: mean 3.97 cm, max error 0.33 cm  PASS (<= 1 cm)
+left Sharp at 5.0 cm: mean 5.07 cm, max error 0.34 cm  PASS (<= 1 cm)
+right Sharp at 5.0 cm: mean 4.91 cm, max error 0.38 cm  PASS (<= 1 cm)
+left Sharp at 6.0 cm: mean 6.14 cm, max error 0.36 cm  PASS (<= 1 cm)
+right Sharp at 6.0 cm: mean 5.89 cm, max error 0.41 cm  PASS (<= 1 cm)
+left Sharp at 7.0 cm: mean 7.09 cm, max error 0.39 cm  PASS (<= 1 cm)
+right Sharp at 7.0 cm: mean 6.93 cm, max error 0.43 cm  PASS (<= 1 cm)
+left Sharp at 8.0 cm: mean 8.12 cm, max error 0.42 cm  PASS (<= 1 cm)
+right Sharp at 8.0 cm: mean 7.88 cm, max error 0.47 cm  PASS (<= 1 cm)
+left Sharp at 9.0 cm: mean 9.06 cm, max error 0.45 cm  PASS (<= 1 cm)
+right Sharp at 9.0 cm: mean 8.91 cm, max error 0.49 cm  PASS (<= 1 cm)
+left Sharp at 10.0 cm: mean 10.15 cm, max error 0.48 cm  PASS (<= 1 cm)
+right Sharp at 10.0 cm: mean 9.84 cm, max error 0.52 cm  PASS (<= 1 cm)
+left Sharp at 12.0 cm: mean 12.18 cm, max error 0.56 cm  PASS (<= 1 cm)
+right Sharp at 12.0 cm: mean 11.79 cm, max error 0.61 cm  PASS (<= 1 cm)
+left Sharp at 15.0 cm: mean 15.22 cm, max error 0.68 cm  PASS (<= 1 cm)
+right Sharp at 15.0 cm: mean 14.76 cm, max error 0.73 cm  PASS (<= 1 cm)
+[CASE INPUT] UT11 external stop timing | acceptance boundary
+Trial 01 | stop-time input 100 ms | limit 100 ms | PASS
+Trial 02 | stop-time input 100 ms | limit 100 ms | PASS
+Trial 03 | stop-time input 100 ms | limit 100 ms | PASS
+Trial 04 | stop-time input 100 ms | limit 100 ms | PASS
+Trial 05 | stop-time input 100 ms | limit 100 ms | PASS
+Trial 06 | stop-time input 100 ms | limit 100 ms | PASS
+Trial 07 | stop-time input 100 ms | limit 100 ms | PASS
+Trial 08 | stop-time input 100 ms | limit 100 ms | PASS
+Trial 09 | stop-time input 100 ms | limit 100 ms | PASS
+Trial 10 | stop-time input 100 ms | limit 100 ms | PASS
+Stop timing case scoring: 10/10 PASS
+
+Physical stop timing: NOT VERIFIED for the current fixture
+

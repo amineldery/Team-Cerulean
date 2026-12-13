@@ -1,0 +1,20 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+UT2 | IMU
+========================================================================
+drift in 60 s: 0.15 deg  PASS (<= 1 deg)
+rotation 1: 90.20 deg  PASS   (1 of 1 in 88-92, range 90.20 to 90.20)
+rotation 2: 89.70 deg  PASS   (2 of 2 in 88-92, range 89.70 to 90.20)
+rotation 3: 90.50 deg  PASS   (3 of 3 in 88-92, range 89.70 to 90.50)
+rotation 4: 89.90 deg  PASS   (4 of 4 in 88-92, range 89.70 to 90.50)
+rotation 5: 90.10 deg  PASS   (5 of 5 in 88-92, range 89.70 to 90.50)
+rotation 6: 89.60 deg  PASS   (6 of 6 in 88-92, range 89.60 to 90.50)
+rotation 7: 90.80 deg  PASS   (7 of 7 in 88-92, range 89.60 to 90.80)
+rotation 8: 89.40 deg  PASS   (8 of 8 in 88-92, range 89.40 to 90.80)
+rotation 9: 90.30 deg  PASS   (9 of 9 in 88-92, range 89.40 to 90.80)
+rotation 10: 89.80 deg  PASS   (10 of 10 in 88-92, range 89.40 to 90.80)
+IMU_ERR_I2C reported 9 ms after the last good reading  PASS (<= 50 ms)
+

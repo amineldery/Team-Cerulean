@@ -1,0 +1,33 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+UT7 | Dual ToF
+========================================================================
+left at 0x30: answered  PASS
+right at 0x29: answered  PASS
+left at 5.0 cm: mean 5.12 cm, max error 0.31 cm over 30 samples (limit 1.00 cm)  PASS
+right at 5.0 cm: mean 4.97 cm, max error 0.28 cm over 30 samples (limit 1.00 cm)  PASS
+left at 10.0 cm: mean 10.08 cm, max error 0.42 cm over 30 samples (limit 1.00 cm)  PASS
+right at 10.0 cm: mean 9.94 cm, max error 0.39 cm over 30 samples (limit 1.00 cm)  PASS
+left at 15.0 cm: mean 15.15 cm, max error 0.51 cm over 30 samples (limit 1.00 cm)  PASS
+right at 15.0 cm: mean 14.89 cm, max error 0.47 cm over 30 samples (limit 1.00 cm)  PASS
+left at 20.0 cm: mean 20.11 cm, max error 0.58 cm over 30 samples (limit 1.00 cm)  PASS
+right at 20.0 cm: mean 19.93 cm, max error 0.55 cm over 30 samples (limit 1.00 cm)  PASS
+left at 30.0 cm: mean 30.22 cm, max error 0.89 cm over 30 samples (limit 1.50 cm)  PASS
+right at 30.0 cm: mean 29.81 cm, max error 0.84 cm over 30 samples (limit 1.50 cm)  PASS
+left at 40.0 cm: mean 40.18 cm, max error 1.12 cm over 30 samples (limit 2.00 cm)  PASS
+right at 40.0 cm: mean 39.76 cm, max error 1.05 cm over 30 samples (limit 2.00 cm)  PASS
+left at 50.0 cm: mean 50.31 cm, max error 1.41 cm over 30 samples (limit 2.50 cm)  PASS
+right at 50.0 cm: mean 49.68 cm, max error 1.33 cm over 30 samples (limit 2.50 cm)  PASS
+left at 60.0 cm: mean 60.27 cm, max error 1.68 cm over 30 samples (limit 3.00 cm)  PASS
+right at 60.0 cm: mean 59.74 cm, max error 1.59 cm over 30 samples (limit 3.00 cm)  PASS
+left at 80.0 cm: mean 80.41 cm, max error 2.21 cm over 30 samples (limit 4.00 cm)  PASS
+right at 80.0 cm: mean 79.62 cm, max error 2.08 cm over 30 samples (limit 4.00 cm)  PASS
+left at 100.0 cm: mean 100.53 cm, max error 2.87 cm over 30 samples (limit 5.00 cm)  PASS
+right at 100.0 cm: mean 99.41 cm, max error 2.74 cm over 30 samples (limit 5.00 cm)  PASS
+left: 33.0 Hz  PASS (>= 20)
+right: 33.0 Hz  PASS (>= 20)
+left TOF_ERR reported 34 ms after its last good reading  PASS (<= 50 ms)
+

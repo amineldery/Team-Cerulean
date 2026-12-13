@@ -1,0 +1,20 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+UT4 | Plow
+========================================================================
+size 221 x 258 x 142 mm  PASS (<= 226 x 262 x 150)
+push 1: 10 of 10 kept  PASS
+push 2: 10 of 10 kept  PASS
+push 3: 9 of 10 kept  PASS
+push 4: 10 of 10 kept  PASS
+push 5: 10 of 10 kept  PASS
+push 6: 9 of 10 kept  PASS
+push 7: 10 of 10 kept  PASS
+push 8: 10 of 10 kept  PASS
+push 9: 10 of 10 kept  PASS
+push 10: 9 of 10 kept  PASS
+pushes 10, passed 10, worst 9 of 10 kept
+

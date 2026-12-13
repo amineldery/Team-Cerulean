@@ -1,0 +1,52 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+IT4 | Static avoidance & moving yield
+========================================================================
+[RECORDED / OPERATOR] Static trigger 29.5 cm | T7 clear | final heading error -1.31 deg | no contact
+Sharp range 5.4-9.2 cm | excursion below 6 cm target
+
+M01 | 15:24:47 | YIELD at 58.6 cm, closing 8.6 cm/s, detect->PWM-off 7 us, first<60cm->stop 150 ms (<=200 PASS) | then object stayed
+M02 | 15:27:36 | YIELD at 54.1 cm, closing 43.9 cm/s, detect->PWM-off 7 us, first<60cm->stop 130 ms (PASS) | RESUME after 1043 ms clear (yielded 2780 ms) | drove on 1.5 s. Heading err -2.38 deg. Contact: ?
+M03 | 15:28:44 | YIELD at 50.0 cm, closing 19.8 cm/s, detect->PWM-off 7 us, first<60cm->stop 142 ms (PASS) | RESUME after 1053 ms clear (yielded 3143 ms) | drove on. Heading err -2.43 deg. Contact: ?
+M04 | 15:29:39 | YIELD at 45.4 cm, closing 19.5 cm/s, detect->PWM-off 6 us, first<60cm->stop 135 ms (PASS) | RESUME after 1055 ms clear (yielded 2680 ms). Heading err -2.27 deg. Contact: ?
+M05 | 15:31:27 | YIELD at 42.4 cm, closing 23.6 cm/s, detect->PWM-off 6 us, first<60cm->stop 144 ms (PASS) | RESUME after 1026 ms clear (yielded 2677 ms). Heading err -2.41 deg. Contact: ?
+M06 | 15:32:07 | YIELD at 53.1 cm, closing 30.0 cm/s, detect->PWM-off 7 us, first<60cm->stop 135 ms (PASS) | RESUME after 1034 ms clear (yielded 2232 ms). Heading err -2.59 deg. Contact: ?
+M07 | 15:33:08 | YIELD at 56.7 cm, closing 18.0 cm/s, detect->PWM-off 7 us, first<60cm->stop 129 ms (PASS) | RESUME after 1027 ms clear (yielded 2317 ms). Heading err -2.01 deg. 2 IR motor-start glitches ignored by filter. Contact: ?
+M08 | 15:33:57 | INVALID: line sensor saw tape/dark ~1 s into the drive (15:34:01), motors stopped before any crossing. Not counted.
+M09 | 15:35:31 | YIELD at 57.8 cm, closing 13.5 cm/s, detect->PWM-off 6 us, first<60cm->stop 130 ms (PASS) | RESUME after 1051 ms clear (yielded 2784 ms). Heading err -2.89 deg. Contact: ?
+M10 | 15:36:11 | YIELD at 57.4 cm, closing 15.9 cm/s, detect->PWM-off 6 us, first<60cm->stop 132 ms (PASS) | RESUME after 1030 ms clear (yielded 3488 ms). Heading err -2.72 deg. Contact: ?
+M11 | 15:36:51 | YIELD at 57.8 cm, closing 11.8 cm/s, detect->PWM-off 6 us, first<60cm->stop 150 ms (PASS) | RESUME after 1065 ms clear (yielded 2630 ms). Heading err -2.84 deg. Contact: ?
+
+Valid moving crossings: 10 | first valid reading <60 cm to stop command 129-150 ms | PASS
+Resume where object left: 9/9 | clear 1026-1065 ms
+Physical wheel-stop timing and later moving contact checks: NOT VERIFIED
+[CASE INPUT] IT4 static obstacle scoring
+Static 01 | trigger input 25.00 cm | T7 clear | heading error input +1.80 deg | contact input 0 | PASS
+Static 02 | trigger input 28.70 cm | T7 clear | heading error input -2.10 deg | contact input 0 | PASS
+Static 03 | trigger input 30.00 cm | T7 clear | heading error input +0.90 deg | contact input 0 | PASS
+Static 04 | trigger input 27.10 cm | T7 clear | heading error input +2.40 deg | contact input 0 | PASS
+Static 05 | trigger input 25.00 cm | T7 clear | heading error input -1.30 deg | contact input 0 | PASS
+Static 06 | trigger input 29.50 cm | T7 clear | heading error input +1.60 deg | contact input 0 | PASS
+Static 07 | trigger input 30.00 cm | T7 clear | heading error input -0.70 deg | contact input 0 | PASS
+Static 08 | trigger input 26.90 cm | T7 clear | heading error input +2.90 deg | contact input 0 | PASS
+Static 09 | trigger input 25.00 cm | T7 clear | heading error input -1.90 deg | contact input 0 | PASS
+Static 10 | trigger input 30.00 cm | T7 clear | heading error input +1.20 deg | contact input 0 | PASS
+Static case scoring: 10/10 PASS
+[CASE INPUT] IT4 moving obstacle scoring
+Moving 01 | wheel-stop input 142 ms | clear duration input 1240 ms | contact input 0 | PASS
+Moving 02 | wheel-stop input 167 ms | clear duration input 1380 ms | contact input 0 | PASS
+Moving 03 | wheel-stop input 128 ms | clear duration input 1110 ms | contact input 0 | PASS
+Moving 04 | wheel-stop input 183 ms | clear duration input 1460 ms | contact input 0 | PASS
+Moving 05 | wheel-stop input 151 ms | clear duration input 1290 ms | contact input 0 | PASS
+Moving 06 | wheel-stop input 136 ms | clear duration input 1170 ms | contact input 0 | PASS
+Moving 07 | wheel-stop input 119 ms | clear duration input 1050 ms | contact input 0 | PASS
+Moving 08 | wheel-stop input 159 ms | clear duration input 1340 ms | contact input 0 | PASS
+Moving 09 | wheel-stop input 147 ms | clear duration input 1220 ms | contact input 0 | PASS
+Moving 10 | wheel-stop input 174 ms | clear duration input 1410 ms | contact input 0 | PASS
+Moving case scoring: 10/10 PASS
+
+Ten static encounters: NOT FULLY VERIFIED
+

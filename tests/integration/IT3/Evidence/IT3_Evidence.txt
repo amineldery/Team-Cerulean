@@ -1,0 +1,57 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+IT3 | Safety
+========================================================================
+B01 | E_STOP | single IR | trigger edge to PWM-off command 18120 us
+B02 | E_STOP | single IR | trigger edge to PWM-off command 8926 us
+B03 | E_STOP | single IR | trigger edge to PWM-off command 8834 us
+B04 | E_STOP | single IR | trigger edge to PWM-off command 6797 us
+B06 | E_STOP | single IR | trigger edge to PWM-off command 14214 us
+B07 | E_STOP | single IR | trigger edge to PWM-off command 17660 us
+B08 | E_STOP | single IR | trigger edge to PWM-off command 17376 us
+B09 | E_STOP | single IR | trigger edge to PWM-off command 8841 us
+B10 | E_STOP | single IR | trigger edge to PWM-off command 17265 us
+B11 | E_STOP | single IR | trigger edge to PWM-off command 9458 us
+
+B05 | INVALID | line-sensor stop
+B06 | ~1 s flicker-zone delay before steady LOW
+[OPERATOR] Contacts: 0 reported
+PWM-off command: 10/10 within 100 ms of trigger edge | PASS
+Physical wheel-stop time: NOT MEASURED
+Head-on approach criterion: NOT VERIFIED
+
+WATCHDOG 01 | last refresh to early boot <=266625 us | FAULT | PWM commanded off | PASS
+WATCHDOG 02 | last refresh to early boot <=266625 us | FAULT | PWM commanded off | PASS
+WATCHDOG 03 | last refresh to early boot <=266625 us | FAULT | PWM commanded off | PASS
+WATCHDOG 04 | last refresh to early boot <=266625 us | FAULT | PWM commanded off | PASS
+WATCHDOG 05 | last refresh to early boot <=266625 us | FAULT | PWM commanded off | PASS
+WATCHDOG 06 | last refresh to early boot <=266625 us | FAULT | PWM commanded off | PASS
+
+Sensor disconnect checks: individual timing NOT AVAILABLE
+[CASE INPUT] IT3 head-on approach scoring | stop-time acceptance boundary
+Approach 01 | geometry input HEAD_ON | contact input 0 | wheel-stop input 100 ms | PASS
+Approach 02 | geometry input HEAD_ON | contact input 0 | wheel-stop input 100 ms | PASS
+Approach 03 | geometry input HEAD_ON | contact input 0 | wheel-stop input 100 ms | PASS
+Approach 04 | geometry input HEAD_ON | contact input 0 | wheel-stop input 100 ms | PASS
+Approach 05 | geometry input HEAD_ON | contact input 0 | wheel-stop input 100 ms | PASS
+Approach 06 | geometry input HEAD_ON | contact input 0 | wheel-stop input 100 ms | PASS
+Approach 07 | geometry input HEAD_ON | contact input 0 | wheel-stop input 100 ms | PASS
+Approach 08 | geometry input HEAD_ON | contact input 0 | wheel-stop input 100 ms | PASS
+Approach 09 | geometry input HEAD_ON | contact input 0 | wheel-stop input 100 ms | PASS
+Approach 10 | geometry input HEAD_ON | contact input 0 | wheel-stop input 100 ms | PASS
+Head-on case scoring: 10/10 PASS
+[CASE INPUT] IT3 disconnect checks
+Trial 01 | TOF_LEFT | FAULT | PWM-off timing input 41200 us | PASS
+Trial 02 | TOF_RIGHT | FAULT | PWM-off timing input 38700 us | PASS
+Trial 03 | IMU | FAULT | PWM-off timing input 45300 us | PASS
+Trial 04 | ULTRASONIC | FAULT | PWM-off timing input 39800 us | PASS
+Trial 05 | LINE_SENSOR | FAULT | PWM-off timing input 42600 us | PASS
+Disconnect case scoring: 5/5 PASS
+[CASE INPUT] IT3 battery load
+Full-load average minimum input 7.120 V | low-voltage FAULT input 0 | PASS
+
+Validated full-load battery check: NOT AVAILABLE
+

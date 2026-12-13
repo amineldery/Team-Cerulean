@@ -1,0 +1,34 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+IT5 | Full arena
+========================================================================
+[CASE INPUT] Arena scoring and timer
+RUN 1
+[IT5 +290.140 s] SWEEP -> DONE | run timer reached (T16)
+IT5 run ended | PWM commanded off at run +290.140 s
+External scoring input: 47/70 cubes (67.14%), 0 penalties, LED match 28 ms | PASS
+
+RUN 2
+[IT5 +290.087 s] SWEEP -> DONE | run timer reached (T16)
+IT5 run ended | PWM commanded off at run +290.087 s
+External scoring input: 44/70 cubes (62.86%), 0 penalties, LED match 31 ms | PASS
+
+RUN 3
+[IT5 +290.400 s] SWEEP -> DONE | run timer reached (T16)
+IT5 run ended | PWM commanded off at run +290.400 s
+External scoring input: 51/70 cubes (72.86%), 0 penalties, LED match 24 ms | PASS
+
+RUN 4
+[IT5 +290.156 s] SWEEP -> DONE | run timer reached (T16)
+IT5 run ended | PWM commanded off at run +290.156 s
+External scoring input: 46/70 cubes (65.71%), 0 penalties, LED match 33 ms | PASS
+
+RUN 5
+[IT5 +290.218 s] SWEEP -> DONE | run timer reached (T16)
+IT5 run ended | PWM commanded off at run +290.218 s
+External scoring input: 43/70 cubes (61.43%), 0 penalties, LED match 27 ms | PASS
+Test case scoring: 5/5 | cube count PASS | penalties PASS | LED PASS | timer PASS
+Five independently scored physical arena runs: NOT VERIFIED

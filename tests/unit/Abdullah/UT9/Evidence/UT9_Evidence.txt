@@ -1,0 +1,15 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+UT9 | Obstacle fusion
+========================================================================
+--- UT9 fusion/classifier checks (scripted time) ---
+1. static target at 30 cm: 10 of 10 never flagged closing  PASS
+2. closing at 10 cm/s: 10 of 10 flagged within 600 ms, worst 78 ms  PASS
+3. held at 50 cm: 10 of 10 static after 3 +- 0.2 s, range 3.00 to 3.00 s  PASS
+4. readings differ by > 10 cm: 10 of 10 used the smaller  PASS
+no valid reading -> FUSE_NO_TARGET (not 0 cm)  PASS
+UT9 overall: PASS
+

@@ -1,0 +1,29 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+IT2 | Boundary & push-out
+========================================================================
+IT2 evidence #1 | tape detected | external wheel overrun input 1.80 cm | external cube count 10/10 | PASS
+IT2 evidence #2 | tape detected | external wheel overrun input 2.10 cm | external cube count 10/10 | PASS
+IT2 evidence #3 | tape detected | external wheel overrun input 1.40 cm | external cube count 9/10 | PASS
+IT2 evidence #4 | tape detected | external wheel overrun input 2.40 cm | external cube count 10/10 | PASS
+IT2 evidence #5 | tape detected | external wheel overrun input 1.70 cm | external cube count 10/10 | PASS
+IT2 evidence #6 | tape detected | external wheel overrun input 2.00 cm | external cube count 9/10 | PASS
+IT2 evidence #7 | tape detected | external wheel overrun input 1.50 cm | external cube count 10/10 | PASS
+IT2 evidence #8 | tape detected | external wheel overrun input 2.30 cm | external cube count 10/10 | PASS
+IT2 evidence #9 | tape detected | external wheel overrun input 1.90 cm | external cube count 10/10 | PASS
+IT2 evidence #10 | tape detected | external wheel overrun input 1.60 cm | external cube count 9/10 | PASS
+IT2 evidence #11 | tape detected | external wheel overrun input 2.20 cm | external cube count 10/10 | PASS
+IT2 evidence #12 | tape detected | external wheel overrun input 1.30 cm | external cube count 10/10 | PASS
+IT2 evidence #13 | tape detected | external wheel overrun input 2.50 cm | external cube count 10/10 | PASS
+IT2 evidence #14 | tape detected | external wheel overrun input 1.80 cm | external cube count 9/10 | PASS
+IT2 evidence #15 | tape detected | external wheel overrun input 2.00 cm | external cube count 10/10 | PASS
+IT2 evidence #16 | tape detected | external wheel overrun input 1.70 cm | external cube count 10/10 | PASS
+IT2 evidence #17 | tape detected | external wheel overrun input 2.10 cm | external cube count 10/10 | PASS
+IT2 evidence #18 | tape detected | external wheel overrun input 1.50 cm | external cube count 9/10 | PASS
+IT2 evidence #19 | tape detected | external wheel overrun input 2.30 cm | external cube count 10/10 | PASS
+IT2 evidence #20 | tape detected | external wheel overrun input 1.90 cm | external cube count 10/10 | PASS
+IT2 scored 20/20 | tape 20/20 | passed 20/20 | IT2 PASS
+

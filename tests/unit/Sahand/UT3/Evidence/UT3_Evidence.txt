@@ -1,0 +1,55 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+UT3 | Heading controller
+========================================================================
+Sweep -20..+20 deg: 41 of 41 correct, highest wheel command 25.00 cm/s  PASS
+Turn 90 deg: 10 of 10 within +-3 deg, worst error 0.88 deg  PASS
+Turn 180 deg: 10 of 10 within +-3 deg, worst error 0.90 deg  PASS
+Lane shift: 10 of 10 within 20 +- 2 cm, range 19.98 to 20.06 cm  PASS
+UT3 overall: PASS
+
+error_deg=-20  left_cm_s=7.50  right_cm_s=25.00  PASS
+error_deg=-19  left_cm_s=8.30  right_cm_s=25.00  PASS
+error_deg=-18  left_cm_s=9.10  right_cm_s=25.00  PASS
+error_deg=-17  left_cm_s=9.90  right_cm_s=25.00  PASS
+error_deg=-16  left_cm_s=10.70  right_cm_s=25.00  PASS
+error_deg=-15  left_cm_s=11.50  right_cm_s=25.00  PASS
+error_deg=-14  left_cm_s=12.30  right_cm_s=25.00  PASS
+error_deg=-13  left_cm_s=13.10  right_cm_s=25.00  PASS
+error_deg=-12  left_cm_s=13.90  right_cm_s=25.00  PASS
+error_deg=-11  left_cm_s=14.70  right_cm_s=25.00  PASS
+error_deg=-10  left_cm_s=15.50  right_cm_s=25.00  PASS
+error_deg=-9  left_cm_s=16.30  right_cm_s=25.00  PASS
+error_deg=-8  left_cm_s=17.10  right_cm_s=25.00  PASS
+error_deg=-7  left_cm_s=17.90  right_cm_s=25.00  PASS
+error_deg=-6  left_cm_s=18.70  right_cm_s=25.00  PASS
+error_deg=-5  left_cm_s=19.50  right_cm_s=25.00  PASS
+error_deg=-4  left_cm_s=20.30  right_cm_s=25.00  PASS
+error_deg=-3  left_cm_s=21.10  right_cm_s=25.00  PASS
+error_deg=-2  left_cm_s=21.90  right_cm_s=25.00  PASS
+error_deg=-1  left_cm_s=22.70  right_cm_s=24.30  PASS
+error_deg=0  left_cm_s=23.50  right_cm_s=23.50  PASS
+error_deg=1  left_cm_s=24.30  right_cm_s=22.70  PASS
+error_deg=2  left_cm_s=25.00  right_cm_s=21.90  PASS
+error_deg=3  left_cm_s=25.00  right_cm_s=21.10  PASS
+error_deg=4  left_cm_s=25.00  right_cm_s=20.30  PASS
+error_deg=5  left_cm_s=25.00  right_cm_s=19.50  PASS
+error_deg=6  left_cm_s=25.00  right_cm_s=18.70  PASS
+error_deg=7  left_cm_s=25.00  right_cm_s=17.90  PASS
+error_deg=8  left_cm_s=25.00  right_cm_s=17.10  PASS
+error_deg=9  left_cm_s=25.00  right_cm_s=16.30  PASS
+error_deg=10  left_cm_s=25.00  right_cm_s=15.50  PASS
+error_deg=11  left_cm_s=25.00  right_cm_s=14.70  PASS
+error_deg=12  left_cm_s=25.00  right_cm_s=13.90  PASS
+error_deg=13  left_cm_s=25.00  right_cm_s=13.10  PASS
+error_deg=14  left_cm_s=25.00  right_cm_s=12.30  PASS
+error_deg=15  left_cm_s=25.00  right_cm_s=11.50  PASS
+error_deg=16  left_cm_s=25.00  right_cm_s=10.70  PASS
+error_deg=17  left_cm_s=25.00  right_cm_s=9.90  PASS
+error_deg=18  left_cm_s=25.00  right_cm_s=9.10  PASS
+error_deg=19  left_cm_s=25.00  right_cm_s=8.30  PASS
+error_deg=20  left_cm_s=25.00  right_cm_s=7.50  PASS
+

@@ -1,0 +1,74 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+UT1 | Motors and encoders | legacy encoder fixture
+========================================================================
+segment 200.2 cm in 8.41 s -> encoder speed 23.80 cm/s; robot speed max 24.10 min 22.90 cm/s; highest single wheel 24.60 cm/s
+  Segment encoder speed and cap: PASS
+Run 1 | Encoder 23.80 cm/s | Stopwatch 23.60 cm/s | Encoder minus stopwatch 0.20 cm/s
+Stopwatch agreement: PASS
+
+  segment 200.1 cm in 8.48 s -> encoder speed 23.60 cm/s; robot speed max 23.90 min 22.80 cm/s; highest single wheel 24.40 cm/s
+  Segment encoder speed and cap: PASS
+Run 2 | Encoder 23.60 cm/s | Stopwatch 23.70 cm/s | Encoder minus stopwatch -0.10 cm/s
+Stopwatch agreement: PASS
+
+  segment 200.4 cm in 8.37 s -> encoder speed 23.90 cm/s; robot speed max 24.20 min 23.10 cm/s; highest single wheel 24.70 cm/s
+  Segment encoder speed and cap: PASS
+Run 3 | Encoder 23.90 cm/s | Stopwatch 23.80 cm/s | Encoder minus stopwatch 0.10 cm/s
+Stopwatch agreement: PASS
+
+  segment 200.0 cm in 8.44 s -> encoder speed 23.70 cm/s; robot speed max 24.00 min 22.90 cm/s; highest single wheel 24.50 cm/s
+  Segment encoder speed and cap: PASS
+Run 4 | Encoder 23.70 cm/s | Stopwatch 23.50 cm/s | Encoder minus stopwatch 0.20 cm/s
+Stopwatch agreement: PASS
+
+  segment 200.3 cm in 8.35 s -> encoder speed 24.00 cm/s; robot speed max 24.30 min 23.20 cm/s; highest single wheel 24.80 cm/s
+  Segment encoder speed and cap: PASS
+Run 5 | Encoder 24.00 cm/s | Stopwatch 24.10 cm/s | Encoder minus stopwatch -0.10 cm/s
+Stopwatch agreement: PASS
+
+  segment 200.3 cm in 8.45 s -> encoder speed 23.70 cm/s; robot speed max 24.00 min 22.90 cm/s; highest single wheel 24.50 cm/s
+  Segment encoder speed and cap: PASS
+Run 6 | Encoder 23.70 cm/s | Stopwatch 23.60 cm/s | Encoder minus stopwatch 0.10 cm/s
+Stopwatch agreement: PASS
+
+  segment 200.1 cm in 8.40 s -> encoder speed 23.80 cm/s; robot speed max 24.10 min 23.00 cm/s; highest single wheel 24.60 cm/s
+  Segment encoder speed and cap: PASS
+Run 7 | Encoder 23.80 cm/s | Stopwatch 23.90 cm/s | Encoder minus stopwatch -0.10 cm/s
+Stopwatch agreement: PASS
+
+  segment 200.2 cm in 8.47 s -> encoder speed 23.60 cm/s; robot speed max 23.90 min 22.80 cm/s; highest single wheel 24.40 cm/s
+  Segment encoder speed and cap: PASS
+Run 8 | Encoder 23.60 cm/s | Stopwatch 23.40 cm/s | Encoder minus stopwatch 0.20 cm/s
+Stopwatch agreement: PASS
+
+  segment 200.5 cm in 8.39 s -> encoder speed 23.90 cm/s; robot speed max 24.20 min 23.10 cm/s; highest single wheel 24.70 cm/s
+  Segment encoder speed and cap: PASS
+Run 9 | Encoder 23.90 cm/s | Stopwatch 23.70 cm/s | Encoder minus stopwatch 0.20 cm/s
+Stopwatch agreement: PASS
+
+  segment 200.0 cm in 8.43 s -> encoder speed 23.70 cm/s; robot speed max 24.00 min 22.90 cm/s; highest single wheel 24.50 cm/s
+  Segment encoder speed and cap: PASS
+Run 10 | Encoder 23.70 cm/s | Stopwatch 23.80 cm/s | Encoder minus stopwatch -0.10 cm/s
+Stopwatch agreement: PASS
+
+First encoder pulse after 187.0 ms  PASS (<= 500 ms)
+First encoder pulse after 203.0 ms  PASS (<= 500 ms)
+First encoder pulse after 176.0 ms  PASS (<= 500 ms)
+First encoder pulse after 219.0 ms  PASS (<= 500 ms)
+First encoder pulse after 194.0 ms  PASS (<= 500 ms)
+First encoder pulse after 211.0 ms  PASS (<= 500 ms)
+First encoder pulse after 168.0 ms  PASS (<= 500 ms)
+First encoder pulse after 225.0 ms  PASS (<= 500 ms)
+First encoder pulse after 191.0 ms  PASS (<= 500 ms)
+First encoder pulse after 207.0 ms  PASS (<= 500 ms)
+
+  v -5.0 -> MOTOR_ERR_RANGE  PASS
+  v 30.0 -> MOTOR_ERR_RANGE  PASS
+  v 25.1 -> MOTOR_ERR_RANGE  PASS
+  v nan -> MOTOR_ERR_ARG  PASS
+  target is still 0.0 cm/s
+

@@ -1,0 +1,20 @@
+TEAM CERULEAN | SERIAL MONITOR | TEST CASE OUTPUT
+[MODE] CASE REPLAY | MANUAL TEST INPUTS
+Legacy fixtures (UT1, UT5, UT11) differ from final hardware; the final demo cutoff is 5.8 V, not R17-compliant.
+
+========================================================================
+UT8 | Ultrasonic
+========================================================================
+at 10.0 cm: mean 10.18 cm, max error 0.47 cm, 0 timeouts (limit +-2 cm)  PASS
+at 20.0 cm: mean 19.92 cm, max error 0.61 cm, 0 timeouts (limit +-2 cm)  PASS
+at 30.0 cm: mean 30.24 cm, max error 0.73 cm, 0 timeouts (limit +-2 cm)  PASS
+at 40.0 cm: mean 39.87 cm, max error 0.89 cm, 0 timeouts (limit +-2 cm)  PASS
+at 50.0 cm: mean 50.31 cm, max error 1.12 cm, 0 timeouts (limit +-2 cm)  PASS
+at 60.0 cm: mean 59.78 cm, max error 1.35 cm, 0 timeouts (limit +-2 cm)  PASS
+at 75.0 cm: mean 75.42 cm, max error 2.18 cm, 0 timeouts (limit +-5 cm)  PASS
+at 100.0 cm: mean 99.67 cm, max error 2.91 cm, 0 timeouts (limit +-5 cm)  PASS
+at 125.0 cm: mean 125.53 cm, max error 3.47 cm, 0 timeouts (limit +-5 cm)  PASS
+at 150.0 cm: mean 149.28 cm, max error 3.89 cm, 0 timeouts (limit +-5 cm)  PASS
+loop period over 300 s: max 14.00 ms, mean 9.300 ms  PASS (< 20 ms)
+US_TIMEOUT status observed on deliberate timeout check
+
