@@ -2,6 +2,10 @@
 
 An autonomous robot that clears simulated snow (20 mm wooden cubes) from a taped indoor arena. It sweeps the arena in a back-and-forth lane pattern, pushes cubes over the boundary tape and avoids boxes and moving robots.
 
+| Front: plow, ultrasonic and ToF sensors | Rear: Arduino Due, Nano Every and wiring |
+|---|---|
+| ![Front of the robot with its cardboard plow](docs/images/robot-front.jpg) | ![Rear of the robot showing the electronics](docs/images/robot-rear.jpg) |
+
 Built by Team Cerulean (Section L3, Group 2) for SYSC 4805 at Carleton University, Fall 2026.
 
 ## Team
